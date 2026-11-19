@@ -10,8 +10,8 @@ def train_logistic_regression(X: np.ndarray, y: np.ndarray, lr: float = 0.1, ste
     """
     Returns the trained weights and bias as (w, b).
     """
-    X=np.asarray(X,float)
-    y=np.asarray(y,float)
+    # X=np.asarray(X,float)
+    # y=np.asarray(y,float)
     N,D=X.shape
     w=np.zeros(D)
     b=0.0
